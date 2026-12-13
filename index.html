@@ -162,11 +162,6 @@ footer a{color:var(--p3);font-weight:700;text-decoration:none}
 </head>
 <body>
 
-<!-- BANNER AVISO DE AFILIACIÓN -->
-<div style="background:rgba(255,212,77,.12);border-bottom:1px solid rgba(255,212,77,.3);color:var(--gold);text-align:center;font-size:12px;padding:8px 16px;line-height:1.4">
-  Aiviralana es una marca afiliada independiente de Wealth Step by Step · No representa oficialmente a la empresa matriz
-</div>
-
 <!-- WhatsApp flotante visible -->
 <a href="https://wa.me/524776152686?text=Hola%2C%20necesito%20ayuda%20con%20la%20suscripci%C3%B3n%20a%20Aiviralana"
    class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Ayuda por WhatsApp">
@@ -516,23 +511,22 @@ document.getElementById('leadForm').addEventListener('submit', function(e){
   window.open('https://wa.me/524776152686?text=' + msg, '_blank');
 });
 
-// Botón "Quiero la plantilla"
+// Botón "Quiero la plantilla" — patrocinador automático + WhatsApp exclusivo (+1 323 285 0508)
 function pedirPlantilla() {
   var nombre = prompt("Para agregar la plantilla, por favor escribe tu NOMBRE COMPLETO:");
   if (nombre === null || nombre.trim() === "") {
     return;
   }
 
-  var patrocinador = prompt("Ahora escribe el nombre de tu PATROCINADOR:");
-  if (patrocinador === null || patrocinador.trim() === "") {
-    return;
-  }
+  // El patrocinador se escribe automáticamente con el nombre de la marca
+  var patrocinador = "Aiviralana";
 
   var mensaje = "Quiero agregar la plantilla para ganar algo extra con el mismo trabajo.%0A%0A" +
                 "Nombre completo: " + encodeURIComponent(nombre) + "%0A" +
                 "Patrocinador: " + encodeURIComponent(patrocinador);
 
-  window.open('https://wa.me/524776152686?text=' + mensaje, '_blank');
+  // WhatsApp exclusivo para la plantilla: +1 323 285 0508
+  window.open('https://wa.me/13232850508?text=' + mensaje, '_blank');
 }
 </script>
 
